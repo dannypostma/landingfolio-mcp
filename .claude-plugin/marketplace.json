@@ -1,0 +1,17 @@
+{
+  "name": "landingfolio",
+  "owner": {
+    "name": "Danny Postma",
+    "url": "https://www.landingfolio.com"
+  },
+  "plugins": [
+    {
+      "name": "landingfolio",
+      "source": "./",
+      "description": "Real landing-page design inspiration for your agent, from the Landingfolio gallery.",
+      "version": "1.0.0",
+      "category": "design"
+    }
+  ],
+  "description": "Landingfolio: real landing-page design inspiration for Claude Code."
+}

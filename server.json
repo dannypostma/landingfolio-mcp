@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dannypostma/landingfolio-mcp",
+  "title": "Landingfolio",
+  "description": "Real landing-page design inspiration: hero, pricing, testimonial and feature section screenshots.",
+  "repository": { "url": "https://github.com/dannypostma/landingfolio-mcp", "source": "github" },
+  "websiteUrl": "https://www.landingfolio.com/mcp",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.landingfolio.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token. Get a free one at https://www.landingfolio.com/mcp. Format: Bearer lf_...",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

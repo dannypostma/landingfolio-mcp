@@ -1,0 +1,22 @@
+{
+  "name": "landingfolio",
+  "version": "1.0.0",
+  "description": "Real landing-page design inspiration for Claude Code: hero, pricing, testimonial and feature sections from the Landingfolio gallery. Needs a free token from landingfolio.com/mcp in LANDINGFOLIO_TOKEN.",
+  "author": {
+    "name": "Danny Postma",
+    "url": "https://www.landingfolio.com"
+  },
+  "homepage": "https://www.landingfolio.com/mcp",
+  "repository": "https://github.com/dannypostma/landingfolio-mcp",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "landing-page",
+    "ui",
+    "inspiration",
+    "frontend",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "privacyPolicyUrl": "https://www.landingfolio.com/legal/privacy-policy"
+}
