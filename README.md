@@ -1,4 +1,6 @@
 # Landingfolio MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dannypostma-landingfolio-mcp-e57cc8b6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dannypostma-landingfolio-mcp-e57cc8b6)
+
 
 **Give your AI agent design taste.** Landingfolio MCP plugs the [Landingfolio](https://www.landingfolio.com) gallery into Claude Code, Cursor, Codex, Windsurf, VS Code and any other MCP client. Your agent pulls real screenshots of hero sections, pricing tables, testimonials, features, CTAs, footers, full landing pages and OG images, and builds from them instead of generic AI layouts.
 
